@@ -2,13 +2,13 @@ Welcome to the sw360chores wiki!
 
 ## Installation Notes for Mac OS X Computers
 
-#### Prerequisites
+### Prerequisites
 
 * Docker https://www.docker.com/products/docker-desktop
 * Homebrew https://brew.sh
 * Well, sw360chores ...
 
-#### Steps 1: Setup Docker Environment
+### Steps 1: Setup Docker Environment
 
 **A.** At first you may need to install a tool which computes hashes for the downloads to check their integrity:
 
@@ -29,7 +29,7 @@ $ brew install md5sha1sum
 $ ./sw360chores.pl --build -- up
 ```
 
-#### Steps 2: Get the SW360 Software
+### Steps 2: Get the SW360 Software
 
 **A.** You need to deploy the SW360 packages to the Liferay container. You can generate the packages from the SW360 project:
 
