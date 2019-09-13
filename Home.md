@@ -49,3 +49,12 @@ mvn package -P deploy
   * The rest API components need to go into the tomcat webapps folder as well (named `tomcat` here)
 * If you want to build the packages and it fails (at the lib-datahandler) at some tests: in 99% of the cases there is no couchdb database server running which is required for tests. Try `-DskipTests`if you would like to avoid it.
 
+### Steps 3: Continue with SW360
+
+After successful installation you need to continue in SW360. Call in a Web browser:
+
+```
+https://localhost:8443/
+```
+
+The certificate is self-signed, so you need to go ahead despite your browser does not recommen it. Go ahead with **Configure Liferay Portal** from the page: https://github.com/eclipse/sw360/wiki/Deploy-Upgrade-to-Liferay-7.2
