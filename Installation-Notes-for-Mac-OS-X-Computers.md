@@ -54,7 +54,13 @@ mvn package -P deploy
 
 ### Steps 3: Continue with SW360
 
-After successful installation you need to continue in SW360. Call in a Web browser:
+After successful installation you should see something like this in the log:
+
+```
+13-Sep-2019 20:08:47.446 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [245,610] milliseconds
+```
+
+(well, not so fast, admitted, MBP 13" Retina 2014) Now you need to continue in SW360. Call in a Web browser:
 
 ```
 https://localhost:8443/
